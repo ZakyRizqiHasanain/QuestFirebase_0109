@@ -1,3 +1,23 @@
 <resources>
     <string name="app_name">FireBase</string>
+    <string name="back">Kembali</string>
+    <string name="entry_siswa">Tambah Siswa</string>
+    <string name="detail_siswa">Detail Siswa</string>
+    <string name="edit_siswa">Edit Siswa</string>
+    <string name="btn_submit">Simpan</string>
+    <string name="nama">Nama Siswa*</string>
+    <string name="alamat">Alamat Siswa*</string>
+    <string name="telpon">Telepon Siswa*</string>
+    <string name="required_field">* wajib diisi</string>
+    <string name="loading">Memuat data</string>
+    <string name="gagal">Gagal memuat data</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="delete">Hapus</string>
+    <string name="attention">Perhatian</string>
+    <string name="delete_question">Apakah Anda yakin ingin menghapus data siswa ini?</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="nama_detail">Nama</string>
+    <string name="alamat_detail">Alamat</string>
+    <string name="telpon_detail">Telepon</string>
 </resources>
