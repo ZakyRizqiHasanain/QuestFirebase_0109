@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "761173613519",
+    "project_id": "fir-e930e",
+    "storage_bucket": "fir-e930e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:761173613519:android:a4c288b698e3fe3ab4d0ba",
+        "android_client_info": {
+          "package_name": "com.example.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPkZatuagy0cIZUCnngtO7-5h7AB1Rt2U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
